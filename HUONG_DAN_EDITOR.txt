@@ -1,0 +1,26 @@
+﻿S_Code 2.1 - khung soạn code kiểu Code::Blocks
+
+CÁCH DÙNG: giải nén cả thư mục, để S_Code_2_1.exe và SCEditor.dll nằm CHUNG một chỗ, rồi chạy file exe.
+
+PHÍM TẮT TRONG KHUNG CODE
+  Ctrl+Space            gợi ý code (cũng tự hiện khi gõ từ 2 chữ)
+  Ctrl+J                bung mẫu: for fori forj ford if ife else while do switch struct class main cp file fast
+  Ctrl+F / F3           tìm / tìm tiếp (Shift+F3: tìm ngược)
+  Ctrl+R                thay thế
+  Ctrl+G                đến dòng
+  Ctrl+Shift+C / X      thêm / bỏ chú thích //     (Ctrl+/ : đảo)
+  Ctrl+D                nhân đôi dòng
+  Ctrl+L                cắt dòng
+  Ctrl+Shift+K          xóa dòng
+  Alt+Lên / Alt+Xuống   chuyển dòng
+  Ctrl+B                đặt/bỏ đánh dấu dòng (hoặc bấm vào lề)
+  Alt+PgUp / Alt+PgDn   nhảy giữa các dòng đánh dấu
+  Ctrl + lăn chuột      phóng to / thu nhỏ (Ctrl+0: về mặc định)
+  Alt + kéo chuột       chọn khối chữ nhật
+  Ctrl + bấm chuột      đặt thêm con trỏ
+  Bấm ô [-] / [+]       gập / mở khối lệnh
+  Chuột phải            menu lệnh (có Gập tất cả / Mở tất cả)
+
+CHAY CODE
+  F5                    Chạy
+  F6                    Mở ô inp / out
